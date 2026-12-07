@@ -30,7 +30,7 @@ i use arch btw
 **💛 Programming, Framework languages & libraries I'm currently learning**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,angular,react,mysql,postgresql" alt="Current Tech" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,angular,mysql,postgresql" alt="Current Tech" />
   <img src="https://skillicons.dev/icons?i=lua" alt="Lua" />
 </p>
 
@@ -39,7 +39,7 @@ i use arch btw
 **🌐 Web languages I'm currently learning**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,html" alt="Web Tech" />
+  <img src="https://skillicons.dev/icons?i=ts,html" alt="Web Tech" />
 </p>
 
 <br/>
